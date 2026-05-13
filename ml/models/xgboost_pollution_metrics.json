@@ -1,0 +1,18 @@
+{
+  "rmse": 5.7578,
+  "mae": 4.7842,
+  "r2": -1.9881,
+  "train_size": 2912,
+  "test_size": 728,
+  "features": [
+    "ville_id",
+    "temperature_moy",
+    "precipitations",
+    "no2_j1",
+    "no2_j2",
+    "no2_j3",
+    "mois",
+    "jour_semaine",
+    "saison"
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "n_clusters": 5,
+  "silhouette_score": 0.432,
+  "features": [
+    "avg_taux_retard",
+    "avg_trains_annules",
+    "avg_no2",
+    "avg_pm10",
+    "avg_pm2_5",
+    "avg_temperature",
+    "avg_precipitations",
+    "variabilite_retard"
+  ],
+  "villes": [
+    {
+      "ville_id": 20,
+      "ville_nom": "Bordeaux",
+      "region": "Nouvelle-Aquitaine",
+      "population": 259809,
+      "lat": 44.8378,
+      "lon": -0.5792,
+      "cluster": 2,
+      "cluster_name": "Transport Fragile",
+      "features": {
+        "avg_taux_retard": 59.1579,
+        "avg_trains_annules": 11.68,
+        "avg_no2": 7.6631,
+        "avg_pm10": 12.9623,
+        "avg_pm2_5": 7.7199,
+        "avg_temperature": 15.0631,
+        "avg_precipitations": 2.1135,
+        "variabilite_retard": 105.0184
+      }
+    },
+    {
+      "ville_id": 23,
+      "ville_nom": "Lille",
+      "region": "Hauts-de-France",
+      "population": 236234,
+      "lat": 50.6292,
+      "lon": 3.0573,
+      "cluster": 1,
+      "cluster_name": "Urbaine Dense",
+      "features": {
+        "avg_taux_retard": 15.7708,
+        "avg_trains_annules": 17.8133,
+        "avg_no2": 12.0614,
+        "avg_pm10": 13.3987,
+        "avg_pm2_5": 9.3634,
+        "avg_temperature": 12.3148,
+        "avg_precipitations": 1.6534,
+        "variabilite_retard": 4.7846
+      }
+    },
+    {
+      "ville_id": 18,
+      "ville_nom": "Lyon",
+      "region": "Auvergne-Rhône-Alpes",
+      "population": 522969,
+      "lat": 45.7578,
+      "lon": 4.832,
+      "cluster": 1,
+      "cluster_name": "Urbaine Dense",
+      "features": {
+        "avg_taux_retard": 17.4841,
+        "avg_trains_annules": 26.4533,
+        "avg_no2": 16.3085,
+        "avg_pm10": 13.7291,
+        "avg_pm2_5": 9.9603,
+        "avg_temperature": 13.638,
+        "avg_precipitations": 1.8301,
+        "variabilite_retard": 5.6478
+      }
+    },
+    {
+      "ville_id": 19,
+      "ville_nom": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "population": 870731,
+      "lat": 43.2965,
+      "lon": 5.3698,
+      "cluster": 0,
+      "cluster_name": "Éco-Performante",
+      "features": {
+        "avg_taux_retard": 13.6927,
+        "avg_trains_annules": 15.6933,
+        "avg_no2": 8.9117,
+        "avg_pm10": 11.4176,
+        "avg_pm2_5": 7.2019,
+        "avg_temperature": 16.3527,
+        "avg_precipitations": 1.2578,
+        "variabilite_retard": 4.6665
+      }
+    },
+    {
+      "ville_id": 22,
+      "ville_nom": "Nantes",
+      "region": "Pays de la Loire",
+      "population": 320732,
+      "lat": 47.2184,
+      "lon": -1.5536,
+      "cluster": 3,
+      "cluster_name": "Éco-Performante",
+      "features": {
+        "avg_taux_retard": 11.7674,
+        "avg_trains_annules": 7.9452,
+        "avg_no2": 6.2853,
+        "avg_pm10": 12.3807,
+        "avg_pm2_5": 7.5743,
+        "avg_temperature": 13.9872,
+        "avg_precipitations": 1.9208,
+        "variabilite_retard": 4.5411
+      }
+    },
+    {
+      "ville_id": 25,
+      "ville_nom": "Nice",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "population": 342669,
+      "lat": 43.7102,
+      "lon": 7.262,
+      "cluster": 0,
+      "cluster_name": "Éco-Performante",
+      "features": {
+        "avg_taux_retard": 14.9515,
+        "avg_trains_annules": 4.5821,
+        "avg_no2": 7.8317,
+        "avg_pm10": 10.3518,
+        "avg_pm2_5": 7.2374,
+        "avg_temperature": 16.6945,
+        "avg_precipitations": 1.1781,
+        "variabilite_retard": 6.4158
+      }
+    },
+    {
+      "ville_id": 17,
+      "ville_nom": "Paris",
+      "region": "Île-de-France",
+      "population": 2161000,
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "cluster": 4,
+      "cluster_name": "Urbaine Dense",
+      "features": {
+        "avg_taux_retard": 11.304,
+        "avg_trains_annules": 240.9333,
+        "avg_no2": 20.0509,
+        "avg_pm10": 13.1868,
+        "avg_pm2_5": 9.3361,
+        "avg_temperature": 13.3262,
+        "avg_precipitations": 1.898,
+        "variabilite_retard": 3.0719
+      }
+    },
+    {
+      "ville_id": 26,
+      "ville_nom": "Rennes",
+      "region": "Bretagne",
+      "population": 222485,
+      "lat": 48.1173,
+      "lon": -1.6778,
+      "cluster": 3,
+      "cluster_name": "Éco-Performante",
+      "features": {
+        "avg_taux_retard": 10.9787,
+        "avg_trains_annules": 9.4225,
+        "avg_no2": 5.7972,
+        "avg_pm10": 11.5943,
+        "avg_pm2_5": 7.4063,
+        "avg_temperature": 13.3158,
+        "avg_precipitations": 2.0085,
+        "variabilite_retard": 5.356
+      }
+    },
+    {
+      "ville_id": 24,
+      "ville_nom": "Strasbourg",
+      "region": "Grand Est",
+      "population": 284677,
+      "lat": 48.5734,
+      "lon": 7.7521,
+      "cluster": 1,
+      "cluster_name": "Urbaine Dense",
+      "features": {
+        "avg_taux_retard": 13.2161,
+        "avg_trains_annules": 7.7391,
+        "avg_no2": 15.3741,
+        "avg_pm10": 14.7837,
+        "avg_pm2_5": 11.513,
+        "avg_temperature": 11.7716,
+        "avg_precipitations": 1.9627,
+        "variabilite_retard": 5.5775
+      }
+    },
+    {
+      "ville_id": 21,
+      "ville_nom": "Toulouse",
+      "region": "Occitanie",
+      "population": 493465,
+      "lat": 43.6047,
+      "lon": 1.4442,
+      "cluster": 3,
+      "cluster_name": "Éco-Performante",
+      "features": {
+        "avg_taux_retard": 16.1272,
+        "avg_trains_annules": 5.0938,
+        "avg_no2": 9.2348,
+        "avg_pm10": 10.6698,
+        "avg_pm2_5": 6.9236,
+        "avg_temperature": 15.1984,
+        "avg_precipitations": 1.9367,
+        "variabilite_retard": 6.6888
+      }
+    }
+  ],
+  "cluster_profiles": {
+    "0": {
+      "name": "Éco-Performante",
+      "n_villes": 2,
+      "villes": [
+        "Marseille",
+        "Nice"
+      ],
+      "center": {
+        "avg_taux_retard": -0.3003,
+        "avg_trains_annules": -0.3564,
+        "avg_no2": -0.5654,
+        "avg_pm10": -1.1596,
+        "avg_pm2_5": -0.8304,
+        "avg_temperature": 1.5234,
+        "avg_precipitations": -1.8513,
+        "variabilite_retard": -0.3216
+      },
+      "avg_values": {
+        "avg_taux_retard": 14.3221,
+        "avg_trains_annules": 10.1377,
+        "avg_no2": 8.3717,
+        "avg_pm10": 10.8847,
+        "avg_pm2_5": 7.2197,
+        "avg_temperature": 16.5236,
+        "avg_precipitations": 1.218,
+        "variabilite_retard": 5.5411
+      }
+    },
+    "1": {
+      "name": "Urbaine Dense",
+      "n_villes": 3,
+      "villes": [
+        "Lille",
+        "Lyon",
+        "Strasbourg"
+      ],
+      "center": {
+        "avg_taux_retard": -0.2152,
+        "avg_trains_annules": -0.2521,
+        "avg_no2": 0.7953,
+        "avg_pm10": 1.1301,
+        "avg_pm2_5": 1.2796,
+        "avg_temperature": -1.0285,
+        "avg_precipitations": 0.1308,
+        "variabilite_retard": -0.3284
+      },
+      "avg_values": {
+        "avg_taux_retard": 15.4903,
+        "avg_trains_annules": 17.3353,
+        "avg_no2": 14.5813,
+        "avg_pm10": 13.9705,
+        "avg_pm2_5": 10.2789,
+        "avg_temperature": 12.5748,
+        "avg_precipitations": 1.8154,
+        "variabilite_retard": 5.3366
+      }
+    },
+    "2": {
+      "name": "Transport Fragile",
+      "n_villes": 1,
+      "villes": [
+        "Bordeaux"
+      ],
+      "center": {
+        "avg_taux_retard": 2.9658,
+        "avg_trains_annules": -0.334,
+        "avg_no2": -0.7206,
+        "avg_pm10": 0.382,
+        "avg_pm2_5": -0.4854,
+        "avg_temperature": 0.5796,
+        "avg_precipitations": 1.12,
+        "variabilite_retard": 2.9984
+      },
+      "avg_values": {
+        "avg_taux_retard": 59.1579,
+        "avg_trains_annules": 11.68,
+        "avg_no2": 7.6631,
+        "avg_pm10": 12.9623,
+        "avg_pm2_5": 7.7199,
+        "avg_temperature": 15.0631,
+        "avg_precipitations": 2.1135,
+        "variabilite_retard": 105.0184
+      }
+    },
+    "3": {
+      "name": "Éco-Performante",
+      "n_villes": 3,
+      "villes": [
+        "Nantes",
+        "Rennes",
+        "Toulouse"
+      ],
+      "center": {
+        "avg_taux_retard": -0.3997,
+        "avg_trains_annules": -0.3948,
+        "avg_no2": -0.8427,
+        "avg_pm10": -0.6672,
+        "avg_pm2_5": -0.774,
+        "avg_temperature": 0.0006,
+        "avg_precipitations": 0.5951,
+        "variabilite_retard": -0.322
+      },
+      "avg_values": {
+        "avg_taux_retard": 12.9578,
+        "avg_trains_annules": 7.4872,
+        "avg_no2": 7.1057,
+        "avg_pm10": 11.5482,
+        "avg_pm2_5": 7.3014,
+        "avg_temperature": 14.1671,
+        "avg_precipitations": 1.9553,
+        "variabilite_retard": 5.5287
+      }
+    },
+    "4": {
+      "name": "Urbaine Dense",
+      "n_villes": 1,
+      "villes": [
+        "Paris"
+      ],
+      "center": {
+        "avg_taux_retard": -0.5202,
+        "avg_trains_annules": 2.9874,
+        "avg_no2": 1.9937,
+        "avg_pm10": 0.5486,
+        "avg_pm2_5": 0.6293,
+        "avg_temperature": -0.5428,
+        "avg_precipitations": 0.4048,
+        "variabilite_retard": -0.404
+      },
+      "avg_values": {
+        "avg_taux_retard": 11.304,
+        "avg_trains_annules": 240.9333,
+        "avg_no2": 20.0509,
+        "avg_pm10": 13.1868,
+        "avg_pm2_5": 9.3361,
+        "avg_temperature": 13.3262,
+        "avg_precipitations": 1.898,
+        "variabilite_retard": 3.0719
+      }
+    }
+  }
+}
